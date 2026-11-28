@@ -64,11 +64,11 @@ O webhook para de inscrever gente sozinho depois de 30/11 às 23h59. Mas quem en
 
 ## 6. E-mail 4: Desafio Barriga Firme (downsell, 1º de dezembro)
 
-`email-4-desafio.html` oferece o **Desafio Barriga Firme 7 Dias por R$ 67** (checkout `pay.kiwify.com.br/eduvfbf`) a quem abandonou a Black e não comprou.
+`email-4-desafio.html` oferece o **Desafio Barriga Firme 7 Dias de R$ 97 por R$ 67** (checkout `pay.kiwify.com.br/eduvfbf`) a quem abandonou a Black e não comprou.
 
 | Assunto | Texto de prévia |
 |---|---|
-| A Black acabou. Mas ainda dá pra começar. | 7 dias, R$ 67, pra você começar antes do verão. |
+| A Black acabou. Mas ainda dá pra começar. | 7 dias, de R$ 97 por R$ 67, pra você começar antes do verão. |
 
 Envie como **campanha única**, não pela automação (ela é pausada no dia 1º):
 
