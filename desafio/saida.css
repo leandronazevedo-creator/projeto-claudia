@@ -1,0 +1,115 @@
+/* ============================================================
+   Aviso de saída (downsell do Desafio Barriga Firme).
+   Usado em /black e /black-november junto com desafio/saida.js.
+   ============================================================ */
+.saida {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 16px;
+  background: rgba(4, 36, 31, 0.62);
+  opacity: 0;
+  transition: opacity 0.25s ease-out;
+}
+.saida[hidden] { display: none; }
+.saida.is-open { opacity: 1; }
+.saida__box {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 34px 24px 22px;
+  text-align: center;
+  box-shadow: 0 20px 48px rgba(4, 36, 31, 0.32);
+  transform: translateY(14px);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.saida.is-open .saida__box { transform: translateY(0); }
+.saida__fechar {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-mid);
+  cursor: pointer;
+}
+.saida__fechar:hover { background: var(--green-pale); color: var(--green-deep); }
+.saida__tag {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--white);
+  background: var(--green-deep);
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin-bottom: 14px;
+}
+.saida__titulo {
+  font-size: clamp(23px, 6vw, 28px);
+  font-weight: 900;
+  line-height: 1.2;
+  color: var(--green-deep);
+  text-wrap: balance;
+  margin-bottom: 10px;
+}
+.saida__texto { font-size: 17px; line-height: 1.6; color: var(--text-mid); }
+.saida__texto strong { color: var(--text-dark); }
+.saida__preco {
+  font-size: 52px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--orange-h);
+  font-variant-numeric: tabular-nums;
+  margin: 16px 0 16px;
+}
+.saida__cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  padding: 14px 20px;
+  border-radius: var(--radius);
+  background: var(--cta);
+  color: var(--white);
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  box-shadow: 0 6px 16px rgba(4, 36, 31, 0.22);
+  transition: background 0.2s;
+}
+.saida__cta:hover { background: var(--cta-h); }
+.saida__nao {
+  margin-top: 10px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  color: var(--text-mid);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.saida__cta:focus-visible,
+.saida__nao:focus-visible,
+.saida__fechar:focus-visible { outline: 3px solid var(--orange-ink); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .saida, .saida__box { transition: none; }
+  .saida__box { transform: none; }
+}
