@@ -41,7 +41,7 @@
   text-wrap: balance;
   margin-bottom: 16px;
 }
-.ds-title__hl { color: var(--orange-h); }
+.ds-title__hl { color: var(--orange-ink); }
 .ds-lead {
   font-size: 18px;
   line-height: 1.7;
@@ -60,7 +60,7 @@
   font-weight: 900;
   line-height: 1;
   letter-spacing: -0.04em;
-  color: var(--orange-h);
+  color: var(--orange-ink);
   font-variant-numeric: tabular-nums;
 }
 .ds-price__note { font-size: 16px; font-weight: 600; color: var(--text-mid); margin-top: 6px; }
