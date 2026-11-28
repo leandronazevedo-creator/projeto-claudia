@@ -1,6 +1,6 @@
 # Carrinho abandonado da Black November (Kiwify → Brevo)
 
-Quem abandona o checkout da Black (`pay.kiwify.com.br/VEL0DzD`) recebe 3 e-mails:
+Quem abandona o checkout da Black (`pay.kiwify.com.br/VEL0DzD`) recebe 3 e-mails, e no dia 1º de dezembro um 4º com o Desafio Barriga Firme (seção 6):
 
 | E-mail | Quando | Assunto | Texto de prévia |
 |---|---|---|---|
@@ -61,3 +61,18 @@ O webhook para de inscrever gente sozinho depois de 30/11 às 23h59. Mas quem en
 ## Limite do plano grátis
 
 300 e-mails por dia. Com 3 e-mails por pessoa, dá para cerca de 100 abandonos por dia com folga. Se passar disso, o Brevo segura os envios até o dia seguinte.
+
+## 6. E-mail 4: Desafio Barriga Firme (downsell, 1º de dezembro)
+
+`email-4-desafio.html` oferece o **Desafio Barriga Firme 7 Dias por R$ 67** (checkout `pay.kiwify.com.br/eduvfbf`) a quem abandonou a Black e não comprou.
+
+| Assunto | Texto de prévia |
+|---|---|
+| A Black acabou. Mas ainda dá pra começar. | 7 dias, R$ 67, pra você começar antes do verão. |
+
+Envie como **campanha única**, não pela automação (ela é pausada no dia 1º):
+
+1. **Campanhas → Criar campanha → E-mail**, com o assunto e a prévia acima.
+2. Destinatários: lista `Black - Abandono`. Em **Excluir**, marque a lista `Black - Compradoras`.
+3. **Editor → Colar seu código HTML** e cole o arquivo.
+4. Agende para **1º de dezembro, por volta das 9h**. O texto diz "A Black November acabou ontem à noite", então precisa sair no dia 1º.
