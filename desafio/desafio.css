@@ -63,6 +63,13 @@
   color: var(--orange-ink);
   font-variant-numeric: tabular-nums;
 }
+.ds-price__old {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-mid);
+  margin-bottom: 4px;
+}
+.ds-price__old s, .ds-card__from s { text-decoration-color: var(--orange); text-decoration-thickness: 2px; }
 .ds-price__note { font-size: 16px; font-weight: 600; color: var(--text-mid); margin-top: 6px; }
 .ds-cta .btn-primary { margin: 0 auto; }
 
@@ -135,6 +142,7 @@
   scroll-margin-top: 20px;
 }
 .ds-card__name { font-size: 19px; font-weight: 800; }
+.ds-card__from { font-size: 18px; color: rgba(255, 255, 255, 0.85); margin-top: 8px; }
 .ds-card__price {
   font-size: clamp(60px, 16vw, 88px);
   font-weight: 900;
