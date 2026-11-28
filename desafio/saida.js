@@ -12,7 +12,7 @@
      "voltar" do navegador.
    ============================================================ */
 (function () {
-  var DESTINO = '../desafio/';
+  var DESTINO = '/desafio/';
   var CHAVE_VISTO = 'downsell_visto';
   var CHAVE_CHECKOUT = 'foi_ao_checkout';
 
