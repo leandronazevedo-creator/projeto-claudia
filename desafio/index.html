@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- Meta Pixel -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1664425621411014');
+  fbq('track', 'PageView');
+  fbq('track', 'ViewContent', {
+    content_name: 'Desafio Barriga Firme 7 Dias',
+    content_category: 'Saúde e Bem-estar',
+    value: 67.00,
+    currency: 'BRL'
+  });
+  </script>
+  <noscript>
+  <img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1664425621411014&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- End Meta Pixel -->
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PNTZ1658DX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PNTZ1658DX');
+  </script>
+  <script>
+    gtag('event', 'view_item', {
+      currency: 'BRL',
+      value: 67.00,
+      items: [{
+        item_name: 'Desafio Barriga Firme 7 Dias',
+        item_category: 'Saúde e Bem-estar',
+        price: 67.00
+      }]
+    });
+
+    document.addEventListener('DOMContentLoaded', function() {
+      document.querySelectorAll('a[href*="pay.kiwify.com.br"]')
+        .forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            gtag('event', 'begin_checkout', {
+              currency: 'BRL',
+              value: 67.00,
+              items: [{
+                item_name: 'Desafio Barriga Firme 7 Dias',
+                price: 67.00
+              }]
+            });
+            fbq('track', 'InitiateCheckout', {
+              content_name: 'Desafio Barriga Firme 7 Dias',
+              value: 67.00,
+              currency: 'BRL'
+            });
+          });
+        });
+    });
+
+    var scrollMarks = {25: false, 50: false, 75: false, 100: false};
+    window.addEventListener('scroll', function() {
+      var scrolled = (window.scrollY + window.innerHeight) /
+                     document.documentElement.scrollHeight * 100;
+      Object.keys(scrollMarks).forEach(function(mark) {
+        if (!scrollMarks[mark] && scrolled >= mark) {
+          scrollMarks[mark] = true;
+          gtag('event', 'scroll_depth', {
+            percent_scrolled: parseInt(mark),
+            page: 'pagina_desafio_downsell'
+          });
+        }
+      });
+    });
+  </script>
+  <!-- End Google tag -->
+
+  <!-- UTM passthrough: repassa os parâmetros utm da URL da página pro link de checkout do Kiwify -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      var pageParams = new URLSearchParams(window.location.search);
+      var utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+      var utmParams = new URLSearchParams();
+      utmKeys.forEach(function(key) {
+        var value = pageParams.get(key);
+        if (value) utmParams.set(key, value);
+      });
+      if (utmParams.toString() === '') return;
+
+      document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(function(link) {
+        var url = new URL(link.href, window.location.href);
+        utmParams.forEach(function(value, key) {
+          url.searchParams.set(key, value);
+        });
+        link.href = url.toString();
+      });
+    });
+  </script>
+  <!-- End UTM passthrough -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafio Barriga Firme 7 Dias · Cláudia Esquarcini</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Em 7 dias, comece a tratar sua diástase, fortaleça seu abdômen e diga adeus à flacidez de forma simples e eficaz. Desafio Barriga Firme por R$ 67.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../desafio/desafio.css">
+</head>
+<body class="pg-desafio">
+
+<!-- CTA FIXO (celular) -->
+<div class="sticky-cta" id="stickyCta" aria-hidden="true" inert>
+  <a href="https://pay.kiwify.com.br/LINK-DO-DESAFIO">QUERO O DESAFIO POR R$&nbsp;67</a>
+</div>
+
+<!-- ============================================================
+     1. TOPO
+     ============================================================ -->
+<header class="ds-hero" id="hero">
+  <div class="container ds-hero__grid">
+
+    <div class="ds-hero__text">
+      <p class="ds-tag">Desafio Barriga Firme &middot; 7 dias</p>
+
+      <h1 class="ds-title">Ainda não é hora dos 6 meses? <span class="ds-title__hl">Comece em 7 dias.</span></h1>
+
+      <p class="ds-lead">Em 7 dias, comece a tratar sua diástase, fortaleça seu abdômen e diga adeus à flacidez de forma simples e eficaz, para aproveitar esse verão sem preocupações ou estresse.</p>
+
+      <div class="ds-price" aria-label="Por 67 reais">
+        <span class="ds-price__new">R$&nbsp;67</span>
+        <span class="ds-price__note">pagamento único</span>
+      </div>
+
+      <div class="cta-block ds-cta">
+        <a href="https://pay.kiwify.com.br/LINK-DO-DESAFIO" class="btn-primary btn-xl">QUERO O DESAFIO BARRIGA FIRME</a>
+        <p class="cta-micro">Garantia de 7 dias &middot; Acesso imediato &middot; Pagamento seguro via Kiwify</p>
+      </div>
+    </div>
+
+    <figure class="ds-hero__photo">
+      <picture>
+        <source srcset="../img/claudia_hero.webp" type="image/webp">
+        <img src="../img/claudia_hero.jpg" alt="Cláudia Esquarcini, sorrindo, de blazer verde" width="900" height="900" fetchpriority="high">
+      </picture>
+      <figcaption>
+        <strong>Com a Cláudia Esquarcini</strong>
+        Especialista em Tratamento de Diástase Abdominal &middot; mais de 10 mil alunas pelo mundo
+      </figcaption>
+    </figure>
+
+  </div>
+</header>
+
+<!-- ============================================================
+     2. POR QUE COMEÇAR AGORA
+     ============================================================ -->
+<section class="ds-section ds-why" id="por-que">
+  <div class="container ds-narrow">
+    <h2 class="ds-h2">O primeiro passo, do tamanho certo</h2>
+    <p>Você não precisa decidir hoje um programa inteiro. Em 7 dias você sente na prática como é trabalhar o abdômen do jeito certo para quem tem diástase, sem o abdominal comum que só piora.</p>
+
+    <ul class="ds-list">
+      <li>
+        <span class="ds-list__check" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span><strong>Comece a tratar sua diástase</strong> com o método da Cláudia.</span>
+      </li>
+      <li>
+        <span class="ds-list__check" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span><strong>Fortaleça seu abdômen</strong> e diga adeus à flacidez.</span>
+      </li>
+      <li>
+        <span class="ds-list__check" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span><strong>Simples e eficaz:</strong> 7 dias para você começar antes do verão.</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================================================
+     3. PREÇO
+     ============================================================ -->
+<section class="ds-section ds-offer" id="oferta">
+  <div class="container">
+    <div class="ds-card" id="checkout">
+      <p class="ds-card__name">Desafio Barriga Firme 7 Dias</p>
+      <p class="ds-card__price">R$&nbsp;67</p>
+      <p class="ds-card__note">pagamento único &middot; acesso imediato</p>
+      <a href="https://pay.kiwify.com.br/LINK-DO-DESAFIO" class="btn-primary btn-xl">QUERO O DESAFIO BARRIGA FIRME</a>
+      <p class="cta-micro cta-micro--light">Garantia de 7 dias &middot; Pagamento seguro via Kiwify</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     4. GARANTIA
+     ============================================================ -->
+<section class="ds-section ds-guarantee" id="cta-final">
+  <div class="container ds-narrow ds-guarantee__inner">
+    <div class="ds-seal" aria-hidden="true">
+      <span class="ds-seal__num">7</span>
+      <span class="ds-seal__days">dias</span>
+    </div>
+    <div>
+      <h2 class="ds-h2">Experimente sem risco</h2>
+      <p>Se em 7 dias você achar que o desafio não é pra você, é só pedir pela Kiwify: você recebe <strong>100% do valor de volta</strong>, sem perguntas.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p class="footer__disclaimer">Os resultados podem variar de pessoa para pessoa. Este programa não substitui avaliação e acompanhamento médico.</p>
+    <p>&copy; 2026 Cláudia Esquarcini &middot; Comunidade Diástase Nunca Mais. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

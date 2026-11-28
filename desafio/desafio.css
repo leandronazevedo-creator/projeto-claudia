@@ -1,0 +1,188 @@
+/* ============================================================
+   /desafio: downsell do Desafio Barriga Firme 7 Dias (R$ 67).
+   Camada sobre css/style.css, no mundo claro de DESIGN.md:
+   branco e verde-pálido, um único bloco verde-profundo (preço),
+   laranja só no botão e no número do preço.
+   ============================================================ */
+.pg-desafio { background: var(--white); }
+.pg-desafio ::selection { background: var(--orange-soft); color: var(--text-dark); }
+
+/* Botão: sombra neutra com deslocamento, sem halo laranja */
+.pg-desafio .btn-primary { box-shadow: 0 6px 16px rgba(4, 36, 31, 0.22); }
+.pg-desafio .btn-primary:hover { box-shadow: 0 10px 22px rgba(4, 36, 31, 0.28); }
+.pg-desafio .btn-primary:focus-visible { outline: 3px solid var(--orange-ink); outline-offset: 3px; }
+.pg-desafio .ds-card .btn-primary:focus-visible { outline-color: var(--orange-soft); }
+
+/* ---------- 1. Topo ---------- */
+.ds-hero {
+  background: linear-gradient(180deg, var(--green-pale) 0%, var(--white) 100%);
+  padding: 32px 0 48px;
+}
+.ds-hero__grid { display: grid; gap: 32px; }
+.ds-hero__text { text-align: center; }
+.ds-tag {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--white);
+  background: var(--green-deep);
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 18px;
+}
+.ds-title {
+  font-size: clamp(30px, 8vw, 54px);
+  font-weight: 900;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--green-deep);
+  text-wrap: balance;
+  margin-bottom: 16px;
+}
+.ds-title__hl { color: var(--orange-h); }
+.ds-lead {
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--text-mid);
+  max-width: 40ch;
+  margin: 0 auto 22px;
+}
+.ds-price {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.ds-price__new {
+  font-size: clamp(60px, 16vw, 92px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--orange-h);
+  font-variant-numeric: tabular-nums;
+}
+.ds-price__note { font-size: 16px; font-weight: 600; color: var(--text-mid); margin-top: 6px; }
+.ds-cta .btn-primary { margin: 0 auto; }
+
+.ds-hero__photo { max-width: 380px; margin: 0 auto; }
+.ds-hero__photo img {
+  border-radius: var(--radius-lg);
+  aspect-ratio: 1;
+  object-fit: cover;
+  box-shadow: 0 12px 36px rgba(11, 100, 88, 0.22);
+}
+.ds-hero__photo figcaption {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text-mid);
+}
+.ds-hero__photo figcaption strong { display: block; font-size: 17px; color: var(--green-deep); }
+
+/* ---------- Faixas ---------- */
+.ds-section { padding: 60px 0; }
+.ds-narrow { max-width: 720px; }
+.ds-h2 {
+  font-size: clamp(26px, 6vw, 38px);
+  font-weight: 900;
+  line-height: 1.15;
+  color: var(--green-deep);
+  text-wrap: balance;
+  margin-bottom: 16px;
+}
+
+/* 2. Por que */
+.ds-why { background: var(--white); }
+.ds-why p { font-size: 18px; line-height: 1.7; color: var(--text-mid); }
+.ds-list { list-style: none; margin-top: 26px; display: grid; gap: 14px; }
+.ds-list li {
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  gap: 12px;
+  align-items: start;
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--text-dark);
+}
+.ds-list__check {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--green-deep);
+  color: var(--white);
+}
+.ds-list strong { color: var(--green-deep); }
+
+/* 3. Preço */
+.ds-offer { background: var(--green-pale); }
+.ds-card {
+  max-width: 520px;
+  margin: 0 auto;
+  background: linear-gradient(160deg, var(--green-deep) 0%, #07463D 100%);
+  color: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 34px 22px 30px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 12px 32px rgba(11, 100, 88, 0.24);
+  scroll-margin-top: 20px;
+}
+.ds-card__name { font-size: 19px; font-weight: 800; }
+.ds-card__price {
+  font-size: clamp(60px, 16vw, 88px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--orange-soft);
+  font-variant-numeric: tabular-nums;
+  margin: 10px 0 6px;
+}
+.ds-card__note { font-size: 16px; color: rgba(255, 255, 255, 0.85); margin-bottom: 22px; }
+
+/* 4. Garantia */
+.ds-guarantee { background: var(--white); }
+.ds-guarantee__inner { display: grid; gap: 20px; justify-items: center; text-align: center; }
+.ds-guarantee p { font-size: 18px; line-height: 1.7; color: var(--text-mid); }
+.ds-guarantee p strong { color: var(--text-dark); }
+.ds-seal {
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  border: 3px solid var(--green-mid);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--green-deep);
+}
+.ds-seal__num { font-size: 42px; font-weight: 900; line-height: 1; }
+.ds-seal__days { font-size: 14px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+
+/* ---------- Tablet e desktop ---------- */
+@media (min-width: 768px) {
+  .ds-section { padding: 84px 0; }
+  .ds-guarantee__inner {
+    grid-template-columns: auto 1fr;
+    justify-items: start;
+    text-align: left;
+    gap: 32px;
+    align-items: center;
+  }
+}
+@media (min-width: 1024px) {
+  .ds-hero { padding: 64px 0 80px; }
+  .ds-hero__grid { grid-template-columns: 1.15fr 0.85fr; align-items: center; gap: 56px; }
+  .ds-hero__text { text-align: left; }
+  .ds-lead { margin-left: 0; }
+  .ds-price { align-items: flex-start; }
+  .ds-cta { align-items: flex-start; }
+  .ds-cta .btn-primary { margin: 0; }
+  .ds-hero__photo { max-width: none; }
+}
