@@ -37,6 +37,7 @@
       '<p class="saida__tag">Antes de você ir</p>' +
       '<h2 class="saida__titulo" id="saida-titulo">Ainda não é hora dos 6 meses? Comece em 7 dias.</h2>' +
       '<p class="saida__texto" id="saida-texto">Com o <strong>Desafio Barriga Firme</strong>, em 7 dias você começa a tratar sua diástase e fortalecer o abdômen, para aproveitar o verão sem preocupação.</p>' +
+      '<p class="saida__de">De <s>R$&nbsp;97</s> por</p>' +
       '<p class="saida__preco">R$&nbsp;67</p>' +
       '<a class="saida__cta" href="' + DESTINO + '">QUERO CONHECER O DESAFIO</a>' +
       '<button type="button" class="saida__nao">Não, obrigada</button>' +

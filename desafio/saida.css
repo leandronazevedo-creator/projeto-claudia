@@ -68,6 +68,13 @@
 }
 .saida__texto { font-size: 17px; line-height: 1.6; color: var(--text-mid); }
 .saida__texto strong { color: var(--text-dark); }
+.saida__de {
+  margin-top: 14px;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text-mid);
+}
+.saida__de s { text-decoration-color: var(--orange); text-decoration-thickness: 2px; }
 .saida__preco {
   font-size: 52px;
   font-weight: 900;
@@ -75,7 +82,7 @@
   letter-spacing: -0.03em;
   color: var(--orange-ink);
   font-variant-numeric: tabular-nums;
-  margin: 16px 0 16px;
+  margin: 4px 0 16px;
 }
 .saida__cta {
   display: flex;
