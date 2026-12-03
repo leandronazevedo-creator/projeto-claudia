@@ -84,11 +84,11 @@
   </script>
   <!-- End Google tag -->
 
-  <!-- UTM passthrough: repassa os parâmetros utm da URL da página pro link de checkout do Kiwify -->
+  <!-- UTM passthrough: repassa os parâmetros utm (e src, sck, fbclid) da URL da página pro link de checkout do Kiwify -->
   <script>
     document.addEventListener('DOMContentLoaded', function() {
       var pageParams = new URLSearchParams(window.location.search);
-      var utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+      var utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'src', 'sck', 'fbclid'];
       var utmParams = new URLSearchParams();
       utmKeys.forEach(function(key) {
         var value = pageParams.get(key);
@@ -114,7 +114,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Desafio Barriga Firme 7 Dias · Cláudia Esquarcini</title>
   <meta name="robots" content="noindex">
-  <meta name="description" content="Em 7 dias, comece a tratar sua diástase, fortaleça seu abdômen e diga adeus à flacidez de forma simples e eficaz. Desafio Barriga Firme de R$ 97 por R$ 67.">
+  <meta name="description" content="A barriguinha que cai por cima da calcinha? 7 aulas curtas, uma por dia, em casa: o primeiro passo do método da Cláudia Esquarcini para começar a firmar a barriga. De R$ 97 por R$ 67, com garantia de 7 dias.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -127,11 +127,11 @@
 
 <!-- CTA FIXO (celular) -->
 <div class="sticky-cta" id="stickyCta" aria-hidden="true" inert>
-  <a href="https://pay.kiwify.com.br/eduvfbf">QUERO O DESAFIO POR R$&nbsp;67</a>
+  <a href="https://pay.kiwify.com.br/eduvfbf">QUERO COMEÇAR POR R$&nbsp;67</a>
 </div>
 
 <!-- ============================================================
-     1. TOPO
+     1. DOBRA PRINCIPAL
      ============================================================ -->
 <header class="ds-hero" id="hero">
   <div class="container ds-hero__grid">
@@ -139,19 +139,22 @@
     <div class="ds-hero__text">
       <p class="ds-tag">Desafio Barriga Firme &middot; 7 dias</p>
 
-      <h1 class="ds-title">Ainda não é hora dos 6 meses? <span class="ds-title__hl">Comece em 7 dias.</span></h1>
+      <h1 class="ds-title">Aquela barriguinha que cai por cima da calcinha? <span class="ds-title__hl">Em 7 dias, você aprende os exercícios certos pra começar a firmar.</span></h1>
 
-      <p class="ds-lead">Em 7 dias, comece a tratar sua diástase, fortaleça seu abdômen e diga adeus à flacidez de forma simples e eficaz, para aproveitar esse verão sem preocupações ou estresse.</p>
+      <p class="ds-lead">Uma aula curta por dia, em casa, menos de 15 minutos. O primeiro passo do método da Cláudia pra quem tem a barriga pochete que não sai com dieta nem abdominal.</p>
 
-      <div class="ds-price" aria-label="De 97 reais por 67 reais">
+      <div class="ds-price" aria-label="De 97 reais por 67 reais à vista, ou 6 parcelas de 12 reais e 57 centavos">
         <span class="ds-price__old">De <s>R$&nbsp;97</s> por</span>
         <span class="ds-price__new">R$&nbsp;67</span>
-        <span class="ds-price__note">pagamento único</span>
+        <span class="ds-price__note">à vista ou 6x de R$&nbsp;12,57</span>
       </div>
 
       <div class="cta-block ds-cta">
-        <a href="https://pay.kiwify.com.br/eduvfbf" class="btn-primary btn-xl">QUERO O DESAFIO BARRIGA FIRME</a>
-        <p class="cta-micro">Garantia de 7 dias &middot; Acesso imediato &middot; Pagamento seguro via Kiwify</p>
+        <a href="https://pay.kiwify.com.br/eduvfbf" class="btn-primary btn-xl">QUERO COMEÇAR O DESAFIO</a>
+        <p class="ds-mini-seal">
+          <span class="ds-mini-seal__badge" aria-hidden="true">7</span>
+          <span><strong>Garantia de 7 dias.</strong> Não gostou, pede o dinheiro de volta.</span>
+        </p>
       </div>
     </div>
 
@@ -170,68 +173,425 @@
 </header>
 
 <!-- ============================================================
-     2. POR QUE COMEÇAR AGORA
+     2. IDENTIFICAÇÃO DA DOR
      ============================================================ -->
-<section class="ds-section ds-why" id="por-que">
+<section class="ds-section ds-pain" id="dor">
   <div class="container ds-narrow">
-    <h2 class="ds-h2">O primeiro passo, do tamanho certo</h2>
-    <p>Você não precisa decidir hoje um programa inteiro. Em 7 dias você sente na prática como é trabalhar o abdômen do jeito certo para quem tem diástase, sem o abdominal comum que só piora.</p>
+    <h2 class="ds-h2">Você se reconhece em alguma dessas?</h2>
 
-    <ul class="ds-list">
-      <li>
-        <span class="ds-list__check" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <span><strong>Comece a tratar sua diástase</strong> com o método da Cláudia.</span>
-      </li>
-      <li>
-        <span class="ds-list__check" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <span><strong>Fortaleça seu abdômen</strong> e diga adeus à flacidez.</span>
-      </li>
-      <li>
-        <span class="ds-list__check" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <span><strong>Simples e eficaz:</strong> 7 dias para você começar antes do verão.</span>
-      </li>
+    <ul class="ds-pain__list">
+      <li>A barriguinha que <strong>cai por cima da calcinha</strong>, mesmo comendo pouco.</li>
+      <li>Olhar no espelho e sentir que <strong>ainda parece grávida</strong>, mesmo com os filhos já grandes.</li>
+      <li>A <strong>pochete que não sai</strong>, nem emagrecendo, nem com abdominal.</li>
+      <li>Só se sentir bem de <strong>legging ou blusa larga</strong>, pra disfarçar.</li>
+      <li>Ficar atrás de todo mundo na hora da foto, ou <strong>cortar a barriga</strong> antes de postar.</li>
+      <li>O <strong>escape de xixi</strong> quando tosse, ri ou pula, e o medo de sair sem absorvente.</li>
+      <li>Uma <strong>vergonha na intimidade</strong> que você nem comenta com ninguém.</li>
+      <li>A <strong>libido que diminuiu</strong>, e a sensação de não se sentir mais desejada.</li>
     </ul>
+
+    <p class="ds-pain__close">Se você se viu em pelo menos uma dessas, saiba: nada disso é falta de esforço seu.</p>
   </div>
 </section>
 
 <!-- ============================================================
-     3. PREÇO
+     2b. POR QUE NÃO RESOLVEU (mecanismo)
+     ============================================================ -->
+<section class="ds-section ds-why-not" id="por-que">
+  <div class="container ds-narrow">
+    <h2 class="ds-h2">Por que dieta e abdominal não tiraram a pochete?</h2>
+
+    <p class="ds-heard__label">Você provavelmente já ouviu:</p>
+    <ul class="ds-heard">
+      <li>"Isso é normal depois dos filhos."</li>
+      <li>"Na sua idade é difícil mudar."</li>
+      <li>"Só cirurgia resolve."</li>
+    </ul>
+
+    <p>Muitas vezes o problema não é gordura. É a <strong>musculatura profunda da barriga, que deixou de sustentar</strong>. Dieta não chega nela, e o abdominal comum aumenta a pressão na barriga e pode até piorar.</p>
+    <p>O método da Cláudia segue outra ordem: <strong>primeiro a respiração, depois a ativação da musculatura profunda, e só então o fortalecimento</strong>. É exatamente nessa ordem que o Desafio te ensina.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     3. O QUE É O DESAFIO
+     ============================================================ -->
+<section class="ds-section ds-what" id="o-que-e">
+  <div class="container ds-narrow">
+    <p class="eyebrow">O que é o Desafio</p>
+    <h2 class="ds-h2">O primeiro passo do método da Cláudia</h2>
+    <p>O Desafio Barriga Firme foi feito <strong>pra quem nunca fez aula com a Cláudia</strong>. Em vez de começar com um programa longo, você começa pelo básico que faz diferença, um dia de cada vez.</p>
+
+    <div class="ds-facts">
+      <div class="ds-fact">
+        <span class="ds-fact__num">7</span>
+        <span class="ds-fact__label">aulas curtas</span>
+      </div>
+      <div class="ds-fact">
+        <span class="ds-fact__num">6 a 8</span>
+        <span class="ds-fact__label">minutos cada</span>
+      </div>
+      <div class="ds-fact">
+        <span class="ds-fact__num">1</span>
+        <span class="ds-fact__label">aula por dia, em casa</span>
+      </div>
+    </div>
+
+    <p>Você compra, recebe o acesso na área de membros da Kiwify e <strong>começa quando quiser</strong>. Não precisa de academia nem de equipamento: só um espaço no chão da sala.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     4. O QUE VOCÊ VAI APRENDER
+     ============================================================ -->
+<section class="ds-section ds-learn" id="aprender">
+  <div class="container">
+    <h2 class="ds-h2 ds-center">O que você vai aprender nos 7 dias</h2>
+
+    <ol class="ds-learn__grid">
+      <li class="ds-learn__card">
+        <span class="ds-learn__num" aria-hidden="true">1</span>
+        <h3>Massagem diafragmática</h3>
+        <p>Solta a região do diafragma e prepara a barriga para respirar do jeito certo.</p>
+      </li>
+      <li class="ds-learn__card">
+        <span class="ds-learn__num" aria-hidden="true">2</span>
+        <h3>Respiração com apneia</h3>
+        <p>Ensina a puxar a barriga pra dentro por dentro, ativando a musculatura profunda que sustenta o abdômen.</p>
+      </li>
+      <li class="ds-learn__card">
+        <span class="ds-learn__num" aria-hidden="true">3</span>
+        <h3>Fortalecimento do abdômen</h3>
+        <p>Exercícios sem o abdominal comum, para começar a deixar a barriga mais firme.</p>
+      </li>
+      <li class="ds-learn__card">
+        <span class="ds-learn__num" aria-hidden="true">4</span>
+        <h3>Ativação do períneo</h3>
+        <p>Trabalha a musculatura do períneo. A Cláudia ensina esse exercício porque ele pode ajudar no escape de xixi e na libido.</p>
+      </li>
+    </ol>
+
+    <div class="cta-block ds-mid-cta">
+      <a href="https://pay.kiwify.com.br/eduvfbf" class="btn-primary btn-xl">QUERO COMEÇAR O DESAFIO</a>
+      <p class="cta-micro">De R$&nbsp;97 por R$&nbsp;67 &middot; PIX, cartão ou boleto &middot; Garantia de 7 dias</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     5. PRA QUEM É
+     ============================================================ -->
+<section class="ds-section ds-for" id="pra-quem">
+  <div class="container ds-narrow">
+    <h2 class="ds-h2">Pra quem é o Desafio</h2>
+
+    <ul class="ds-list">
+      <li>
+        <span class="ds-list__check" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span><strong>Mulheres de 40 a 65 anos</strong> que querem firmar a barriga.</span>
+      </li>
+      <li>
+        <span class="ds-list__check" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span><strong>Quem teve filho</strong>, mesmo que tenha sido há 10, 20 ou 30 anos.</span>
+      </li>
+      <li>
+        <span class="ds-list__check" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span><strong>Quem está na menopausa</strong> e sentiu a barriga mudar.</span>
+      </li>
+      <li>
+        <span class="ds-list__check" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span><strong>Quem já tentou dieta, academia e abdominal</strong> e não resolveu.</span>
+      </li>
+      <li>
+        <span class="ds-list__check" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span><strong>Quem nunca fez aula com a Cláudia</strong> e quer começar pelo primeiro passo.</span>
+      </li>
+    </ul>
+
+    <div class="ds-not">
+      <h3 class="ds-not__title">Não é pra quem:</h3>
+      <ul>
+        <li>Teve bebê há pouco tempo ou está com orientação médica de repouso. Nesse caso, converse antes com seu médico.</li>
+        <li>Espera resultado sem fazer as aulas.</li>
+        <li>Já é aluna da Comunidade Diástase Nunca Mais: o Desafio já está incluso pra você como bônus.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     6. PROVA SOCIAL (depoimentos reais, já autorizados)
+     ============================================================ -->
+<section class="ds-section ds-proof" id="prova">
+  <div class="container">
+    <h2 class="ds-h2 ds-center">O que alunas do método da Cláudia relatam</h2>
+    <p class="ds-proof__intro">Relatos reais de alunas que seguiram o método completo da Cláudia, que começa exatamente por esses exercícios. Toque em qualquer print para ampliar.</p>
+
+    <div class="print-grid">
+      <button type="button" class="print" data-full="../img/depoimentos/grupo-3-aulas.webp">
+        <picture>
+          <source srcset="../img/depoimentos/grupo-3-aulas.webp" type="image/webp">
+          <img src="../img/depoimentos/grupo-3-aulas.jpg" alt="Print do grupo de WhatsApp com foto de antes e depois da barriga e a mensagem: olha meninas, já deu diferença, só três aulas" width="337" height="589" loading="lazy">
+        </picture>
+      </button>
+      <button type="button" class="print" data-full="../img/depoimentos/comentario-15-dias.webp">
+        <picture>
+          <source srcset="../img/depoimentos/comentario-15-dias.webp" type="image/webp">
+          <img src="../img/depoimentos/comentario-15-dias.jpg" alt="Comentário de aluna relatando que com 15 dias de aulas já está bem melhor" width="800" height="231" loading="lazy">
+        </picture>
+      </button>
+      <button type="button" class="print" data-full="../img/depoimentos/escape-absorvente.webp">
+        <picture>
+          <source srcset="../img/depoimentos/escape-absorvente.webp" type="image/webp">
+          <img src="../img/depoimentos/escape-absorvente.jpg" alt="Mensagem de aluna: usava 3 absorventes íntimos por dia por causa de escape de xixi e hoje não usa mais" width="801" height="281" loading="lazy">
+        </picture>
+      </button>
+      <button type="button" class="print" data-full="../img/depoimentos/aluna-54-anos.webp">
+        <picture>
+          <source srcset="../img/depoimentos/aluna-54-anos.webp" type="image/webp">
+          <img src="../img/depoimentos/aluna-54-anos.jpg" alt="Print de conversa com foto do resultado de aluna de 54 anos relatando que todos diziam que ela não conseguiria por causa da idade e da menopausa" width="626" height="1280" loading="lazy">
+        </picture>
+      </button>
+      <button type="button" class="print" data-full="../img/depoimentos/escape-comentario-cintura.webp">
+        <picture>
+          <source srcset="../img/depoimentos/escape-comentario-cintura.webp" type="image/webp">
+          <img src="../img/depoimentos/escape-comentario-cintura.jpg" alt="Comentário de aluna no Instagram: depois que começou os exercícios, melhorou o escape de xixi, o estômago baixou e está ganhando cintura" width="828" height="336" loading="lazy">
+        </picture>
+      </button>
+      <button type="button" class="print" data-full="../img/depoimentos/cintas-resultado.webp">
+        <picture>
+          <source srcset="../img/depoimentos/cintas-resultado.webp" type="image/webp">
+          <img src="../img/depoimentos/cintas-resultado.jpg" alt="Print de aluna com fotos do resultado relatando que passou a vida usando cintas modeladoras e encontrou um caminho gentil" width="828" height="898" loading="lazy">
+        </picture>
+      </button>
+    </div>
+
+    <h3 class="ds-h3 ds-center">Antes e depois de alunas</h3>
+    <div class="ba-grid">
+      <button type="button" class="print ba-item" data-full="../img/antes-depois/antes-depois-02.webp">
+        <picture>
+          <source srcset="../img/antes-depois/antes-depois-02.webp" type="image/webp">
+          <img src="../img/antes-depois/antes-depois-02.jpg" alt="Aluna de lado, comparando o antes e os primeiros 15 dias de programa, com a barriga visivelmente menor" width="808" height="951" loading="lazy">
+        </picture>
+      </button>
+      <button type="button" class="print ba-item" data-full="../img/antes-depois/antes-depois-01.webp">
+        <picture>
+          <source srcset="../img/antes-depois/antes-depois-01.webp" type="image/webp">
+          <img src="../img/antes-depois/antes-depois-01.jpg" alt="Antes e depois de aluna, de frente, mostrando a redução do volume da barriga" width="798" height="522" loading="lazy">
+        </picture>
+      </button>
+      <button type="button" class="print ba-item" data-full="../img/antes-depois/antes-depois-03.webp">
+        <picture>
+          <source srcset="../img/antes-depois/antes-depois-03.webp" type="image/webp">
+          <img src="../img/antes-depois/antes-depois-03.jpg" alt="Antes e depois de aluna de conjunto de treino, de frente, com o abdômen mais firme na segunda foto" width="828" height="705" loading="lazy">
+        </picture>
+      </button>
+    </div>
+
+    <p class="disclaimer-line ds-proof__disclaimer">Resultados individuais podem variar. Depoimentos e fotos reais de alunas do método da Cláudia, usados com autorização.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     7. A ESPECIALISTA
+     ============================================================ -->
+<section class="ds-section ds-bio" id="bio">
+  <div class="container">
+    <div class="bio-inner">
+
+      <div class="bio-photo">
+        <picture>
+          <source srcset="../img/claudia_rosto.webp" type="image/webp">
+          <img src="../img/claudia_rosto.jpg"
+               alt="Cláudia Esquarcini, especialista em tratamento de diástase abdominal"
+               width="480" height="480"
+               loading="lazy">
+        </picture>
+      </div>
+
+      <div class="bio-content">
+        <p class="eyebrow">Quem vai te ensinar</p>
+        <h2>Cláudia Esquarcini</h2>
+        <p class="bio-credential">Especialista em Tratamento de Diástase Abdominal &middot; Mais de 10 mil alunas pelo mundo</p>
+
+        <p>A Cláudia dedica a carreira dela a cuidar da barriga de mulheres que já fizeram de tudo: dieta, academia, abdominal, e nunca ouviram que o problema não era gordura, e sim a musculatura profunda que deixou de sustentar.</p>
+        <p>Mais de 10 mil alunas pelo mundo depois, os relatos se repetem: barriga desinchando, escapes melhorando, mulheres se reconhecendo de novo no espelho.</p>
+        <p>O Desafio é a porta de entrada: os mesmos fundamentos que ela ensina às alunas, em 7 aulas curtas pra você fazer em casa.</p>
+
+        <blockquote class="claudia-quote claudia-quote--bio">
+          <p>"A Cláudia é paciente, tranquila e se importa com as alunas."</p>
+          <footer>Palavras de aluna, na pesquisa da comunidade</footer>
+        </blockquote>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     8. OFERTA + PREÇO
      ============================================================ -->
 <section class="ds-section ds-offer" id="oferta">
   <div class="container">
     <div class="ds-card" id="checkout">
       <p class="ds-card__name">Desafio Barriga Firme 7 Dias</p>
+
+      <ul class="ds-card__list">
+        <li>7 aulas curtas, de 6 a 8 minutos, uma por dia</li>
+        <li>Massagem diafragmática, respiração com apneia, fortalecimento do abdômen e ativação do períneo</li>
+        <li>Acesso pela área de membros da Kiwify, no celular ou no computador</li>
+        <li>Você começa quando quiser, no seu ritmo</li>
+        <li>Garantia incondicional de 7 dias</li>
+      </ul>
+
       <p class="ds-card__from">De <s>R$&nbsp;97</s> por</p>
       <p class="ds-card__price">R$&nbsp;67</p>
-      <p class="ds-card__note">pagamento único &middot; acesso imediato</p>
-      <a href="https://pay.kiwify.com.br/eduvfbf" class="btn-primary btn-xl">QUERO O DESAFIO BARRIGA FIRME</a>
-      <p class="cta-micro cta-micro--light">Garantia de 7 dias &middot; Pagamento seguro via Kiwify</p>
+      <p class="ds-card__note">à vista ou 6x de R$&nbsp;12,57</p>
+      <a href="https://pay.kiwify.com.br/eduvfbf" class="btn-primary btn-xl">QUERO COMEÇAR O DESAFIO</a>
+      <p class="cta-micro cta-micro--light">PIX, cartão ou boleto &middot; Acesso imediato &middot; Compra segura pela Kiwify</p>
+    </div>
+
+    <div class="ds-guarantee__inner ds-guarantee__box">
+      <div class="ds-seal" aria-hidden="true">
+        <span class="ds-seal__num">7</span>
+        <span class="ds-seal__days">dias</span>
+      </div>
+      <div>
+        <h2 class="ds-h2">Garantia de 7 dias. O risco é todo nosso.</h2>
+        <p>Faça as aulas. Se em 7 dias você achar que o Desafio não é pra você, é só pedir pela Kiwify: você recebe <strong>100% do valor de volta</strong>, sem perguntas.</p>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ============================================================
-     4. GARANTIA
+     9. FAQ
      ============================================================ -->
-<section class="ds-section ds-guarantee" id="cta-final">
-  <div class="container ds-narrow ds-guarantee__inner">
-    <div class="ds-seal" aria-hidden="true">
-      <span class="ds-seal__num">7</span>
-      <span class="ds-seal__days">dias</span>
-    </div>
-    <div>
-      <h2 class="ds-h2">Experimente sem risco</h2>
-      <p>Se em 7 dias você achar que o desafio não é pra você, é só pedir pela Kiwify: você recebe <strong>100% do valor de volta</strong>, sem perguntas.</p>
+<section class="ds-section ds-faq" id="faq">
+  <div class="container">
+    <h2 class="ds-h2 ds-center">Dúvidas frequentes</h2>
+
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq-a1">
+          Preciso de algum equipamento?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" id="faq-a1" hidden>
+          <p>Não. Você faz tudo em casa, sem academia e sem aparelho. Só precisa de um espaço no chão.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq-a2">
+          Quanto tempo por dia?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" id="faq-a2" hidden>
+          <p>Cada aula tem de 6 a 8 minutos. Contando o tempo de se ajeitar, são menos de 15 minutos por dia.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq-a6">
+          Já comecei outras coisas e não consegui manter. Por que agora seria diferente?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" id="faq-a6" hidden>
+          <p>Porque o Desafio foi pensado pra caber na rotina mais corrida: são só 7 aulas, de 6 a 8 minutos cada, uma por dia. Dá pra fazer antes do banho. Você não precisa se comprometer com meses, só com os próximos 7 dias.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq-a7">
+          Minha diástase é antiga, ou já fiz cesárea. Posso fazer?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" id="faq-a7" hidden>
+          <p>A maioria das alunas da Cláudia tem entre 40 e 65 anos e teve filhos há muitos anos. Os exercícios são leves e começam pela respiração. Se você tem alguma condição de saúde, como hérnia, ou está em recuperação de cirurgia, converse com seu médico antes de começar.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq-a8">
+          E se eu não souber fazer os exercícios do jeito certo?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" id="faq-a8" hidden>
+          <p>As aulas são em vídeo, então você pode pausar e assistir de novo quantas vezes precisar, no seu ritmo.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq-a3">
+          Funciona na minha idade?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" id="faq-a3" hidden>
+          <p>A maioria das alunas da Cláudia tem entre 40 e 65 anos, e há alunas de quase 70. Os exercícios começam pela respiração e respeitam o seu ritmo. Uma aluna de 54 anos, na menopausa, conta que todos diziam que ela não conseguiria por causa da idade: o relato dela está nos prints acima. Os resultados variam de pessoa para pessoa.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq-a4">
+          E se eu não gostar?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" id="faq-a4" hidden>
+          <p>Você tem 7 dias de garantia incondicional. Se não gostar, é só pedir o reembolso pela Kiwify e recebe 100% do valor de volta.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq-a5">
+          Como recebo o acesso?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a" id="faq-a5" hidden>
+          <p>No PIX e no cartão, o acesso chega na hora: você recebe por e-mail o login da área de membros da Kiwify. No boleto, chega assim que o pagamento é compensado. Dá pra assistir no celular ou no computador e começar quando quiser.</p>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
 
-<footer class="footer">
+<!-- ============================================================
+     10. CTA FINAL
+     ============================================================ -->
+<section class="s-final" id="cta-final">
   <div class="container">
-    <p class="footer__disclaimer">Os resultados podem variar de pessoa para pessoa. Este programa não substitui avaliação e acompanhamento médico.</p>
+    <h2 class="section-title section-title--light section-title--center">Daqui a 7 dias, você pode estar sentindo a primeira diferença.</h2>
+
+    <p class="final-text">Você passou anos colocando todo mundo na frente. Agora são só 15 minutos por dia pra você. Não precisa decidir um programa inteiro hoje, só dar o primeiro passo, em casa, com quem já ajudou mais de 10 mil mulheres a cuidar da barriga.</p>
+
+    <div class="final-price">
+      <p class="ds-final__from">De <s>R$&nbsp;97</s> por</p>
+      <p class="final-install"><strong>R$&nbsp;67</strong></p>
+      <p class="final-or">à vista ou 6x de R$&nbsp;12,57</p>
+    </div>
+
+    <a href="https://pay.kiwify.com.br/eduvfbf" class="btn-primary btn-xl">QUERO COMEÇAR O DESAFIO</a>
+    <p class="cta-micro cta-micro--light">PIX, cartão ou boleto &middot; Acesso imediato &middot; Compra segura pela Kiwify</p>
+
+    <div class="final-badge">&#10003; 7 dias de garantia incondicional &middot; Seu dinheiro de volta se não gostar</div>
+  </div>
+</section>
+
+<footer class="footer">
+  <!-- PENDENTE: canal de suporte (a combinar com a Cláudia), CNPJ/CPF e links de Política de Privacidade e Termos de Uso -->
+  <div class="container">
+    <p class="footer__disclaimer">Resultados individuais podem variar. Depoimentos são relatos reais de alunas, usados com autorização. Este programa não substitui avaliação e acompanhamento médico.</p>
     <p>&copy; 2026 Cláudia Esquarcini &middot; Comunidade Diástase Nunca Mais. Todos os direitos reservados.</p>
   </div>
 </footer>
+
+<!-- LIGHTBOX para ampliar os prints -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Print ampliado" hidden>
+  <button type="button" class="lightbox__close" aria-label="Fechar imagem ampliada">&times;</button>
+  <img alt="Print de depoimento ampliado" class="lightbox__img">
+</div>
 
 <script src="../js/script.js"></script>
 </body>
