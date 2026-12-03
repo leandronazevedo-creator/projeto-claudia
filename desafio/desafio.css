@@ -411,3 +411,72 @@
   .ds-mini-seal { margin-left: 0; }
   .ds-hero__photo { max-width: none; }
 }
+
+/* ---------- Carrossel de antes e depois ---------- */
+.ds-carousel { max-width: 720px; margin: 0 auto; }
+.ds-carousel__track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 4px 22px rgba(11, 100, 88, 0.16);
+  background: var(--off-white);
+}
+.ds-carousel__track::-webkit-scrollbar { display: none; }
+.ds-carousel__track:focus-visible { outline: 3px solid var(--green-mid); outline-offset: 3px; }
+.ds-slide {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+.pg-desafio .ds-slide__img {
+  margin: 0;
+  border-radius: 0;
+  box-shadow: none;
+  aspect-ratio: 4 / 3;
+  background: var(--off-white);
+}
+.ds-slide__img picture { display: block; width: 100%; height: 100%; }
+.ds-slide__img img { width: 100%; height: 100%; object-fit: contain; }
+.ds-slide figcaption {
+  padding: 12px 16px 14px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--green-deep);
+  background: var(--white);
+}
+.ds-carousel__nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 16px;
+}
+.ds-carousel__btn {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: none;
+  background: var(--green-deep);
+  color: var(--white);
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s;
+}
+.ds-carousel__btn:hover { background: var(--green-mid); }
+.ds-carousel__btn:focus-visible { outline: 3px solid var(--orange-ink); outline-offset: 3px; }
+.ds-carousel__btn:disabled { opacity: 0.35; cursor: default; background: var(--green-deep); }
+.ds-carousel__count {
+  min-width: 70px;
+  text-align: center;
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--green-deep);
+  font-variant-numeric: tabular-nums;
+}
