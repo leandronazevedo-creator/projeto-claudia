@@ -229,15 +229,6 @@
 
 /* 2b. Por que não resolveu */
 .ds-why-not { background: var(--white); }
-.ds-heard {
-  font-size: clamp(20px, 4.6vw, 24px);
-  font-weight: 700;
-  font-style: italic;
-  line-height: 1.45;
-  color: var(--green-deep) !important;
-  margin-bottom: 22px;
-}
-
 /* 3. O que é */
 .ds-what { background: var(--green-pale); }
 .ds-big {
@@ -371,6 +362,7 @@
 @media (min-width: 768px) {
   .ds-section { padding: 84px 0; }
   .ds-learn__grid { grid-template-columns: repeat(2, 1fr); }
+  .ds-learn__card:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 7px); }
   .ds-guarantee__box { padding: 32px 36px; }
   .ds-guarantee__inner {
     grid-template-columns: auto 1fr;
@@ -478,3 +470,51 @@
 /* Citação da aluna no bloco da Cláudia: sem faixa lateral */
 .pg-desafio .claudia-quote--bio { border-left: none; padding-left: 0; }
 .pg-desafio .claudia-quote--bio p::before { content: none; }
+
+/* ---------- Fala da Cláudia ---------- */
+.ds-quote { margin: 22px 0 26px; }
+.ds-quote blockquote p {
+  font-size: clamp(20px, 4.6vw, 24px) !important;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.45 !important;
+  color: var(--green-deep) !important;
+}
+.ds-quote figcaption {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  font-size: 16px;
+  color: var(--text-mid);
+}
+.ds-quote figcaption img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--white);
+  box-shadow: 0 0 0 2px rgba(21, 143, 124, 0.35);
+}
+.ds-quote figcaption strong { color: var(--green-deep); }
+
+/* ---------- Mensagens de alunas do Desafio (balão de conversa) ---------- */
+.ds-chat { display: grid; gap: 18px; max-width: 760px; margin: 0 auto 8px; }
+.ds-chat__item { margin: 0; }
+.pg-desafio .ds-chat__print { margin: 0; border-radius: 16px; box-shadow: 0 4px 22px rgba(11, 100, 88, 0.16); }
+.ds-chat__item figcaption { margin: 8px 0 0 6px; font-size: 15px; font-weight: 700; color: var(--green-deep); }
+.ds-proof .ds-h3 { margin-top: 52px; }
+
+/* Fala de aluna no CTA final (fundo verde escuro) */
+.ds-final-quote { max-width: 660px; margin: 0 auto 22px; }
+.ds-final-quote p {
+  font-size: clamp(21px, 4.8vw, 28px);
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.35;
+  color: var(--white);
+}
+.ds-final-quote figcaption { margin-top: 10px; font-size: 15px; font-weight: 600; color: var(--green-light); }
+@media (min-width: 768px) {
+  .ds-chat { grid-template-columns: repeat(2, 1fr); align-items: start; }
+}
